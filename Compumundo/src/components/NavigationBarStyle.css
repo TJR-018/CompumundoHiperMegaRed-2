@@ -1,0 +1,7 @@
+.navbar-fixed-custom {
+    border-image: linear-gradient(to right, #0b37c7, #e71b1b);
+    border-top: 5px solid transparent;
+    border-image-slice: 1;
+    outline: 1px solid #cccccc;
+    lighting-color: #0b37c7;
+}
